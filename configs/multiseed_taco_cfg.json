@@ -1,0 +1,95 @@
+{
+  "project_dir": "/content/runs/multiseed_taco",
+  "max_parallel": 3,
+  "out_csv": "/content/results/multiseed_taco_eval.csv",
+  "measure_speed": false,
+  "splits": {
+    "taco_test": "/content/data/taco/test"
+  },
+  "jobs": [
+    {
+      "name": "taco_base_s0",
+      "exp": "base",
+      "data": "/content/data/taco/data.yaml",
+      "weights": "/content/weights/yolo26n.pt",
+      "epochs": 60,
+      "patience": 20,
+      "seed": 0,
+      "batch": 16,
+      "imgsz": 640,
+      "workers": 3,
+      "optimizer": "AdamW",
+      "lr0": 0.001
+    },
+    {
+      "name": "taco_ds_csa_s0",
+      "exp": "ds_csa_both_s64",
+      "data": "/content/data/taco/data.yaml",
+      "weights": "/content/weights/yolo26n.pt",
+      "epochs": 60,
+      "patience": 20,
+      "seed": 0,
+      "batch": 16,
+      "imgsz": 640,
+      "workers": 3,
+      "optimizer": "AdamW",
+      "lr0": 0.001
+    },
+    {
+      "name": "taco_base_s1",
+      "exp": "base",
+      "data": "/content/data/taco/data.yaml",
+      "weights": "/content/weights/yolo26n.pt",
+      "epochs": 60,
+      "patience": 20,
+      "seed": 1,
+      "batch": 16,
+      "imgsz": 640,
+      "workers": 3,
+      "optimizer": "AdamW",
+      "lr0": 0.001
+    },
+    {
+      "name": "taco_ds_csa_s1",
+      "exp": "ds_csa_both_s64",
+      "data": "/content/data/taco/data.yaml",
+      "weights": "/content/weights/yolo26n.pt",
+      "epochs": 60,
+      "patience": 20,
+      "seed": 1,
+      "batch": 16,
+      "imgsz": 640,
+      "workers": 3,
+      "optimizer": "AdamW",
+      "lr0": 0.001
+    },
+    {
+      "name": "taco_base_s2",
+      "exp": "base",
+      "data": "/content/data/taco/data.yaml",
+      "weights": "/content/weights/yolo26n.pt",
+      "epochs": 60,
+      "patience": 20,
+      "seed": 2,
+      "batch": 16,
+      "imgsz": 640,
+      "workers": 3,
+      "optimizer": "AdamW",
+      "lr0": 0.001
+    },
+    {
+      "name": "taco_ds_csa_s2",
+      "exp": "ds_csa_both_s64",
+      "data": "/content/data/taco/data.yaml",
+      "weights": "/content/weights/yolo26n.pt",
+      "epochs": 60,
+      "patience": 20,
+      "seed": 2,
+      "batch": 16,
+      "imgsz": 640,
+      "workers": 3,
+      "optimizer": "AdamW",
+      "lr0": 0.001
+    }
+  ]
+}

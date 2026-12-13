@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 434" width="700" height="434" role="img">
+<style>
+  svg { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  .svg-bg { fill: #FDFCFA; }
+  .panel { fill: #F6F8FB; stroke: #D5DEE8; stroke-width: 1.2; }
+  .panel-fine { fill: #EFFBF7; stroke: #8EDAC2; stroke-width: 1.2; }
+  .panel-warn { fill: #FFF9EC; stroke: #F0C975; stroke-width: 1.2; }
+  .node-trunk { fill: #EDF5FF; stroke: #257DE0; stroke-width: 1.3; }
+  .node-p5 { fill: #DCEBFF; stroke: #185BB0; stroke-width: 1.6; }
+  .node-fine { fill: #E6FAF3; stroke: #009B7A; stroke-width: 1.3; }
+  .node-csa { fill: #D5F6EC; stroke: #008A6C; stroke-width: 1.8; }
+  .node-amber { fill: #FFF4D9; stroke: #D98A00; stroke-width: 1.5; }
+  .node-neutral { fill: #FFFFFF; stroke: #C3CEDB; stroke-width: 1.2; }
+  .node-banner { fill: #14284B; stroke: #14284B; stroke-width: 1.3; }
+  .node-masked { fill: #FDEEEF; stroke: #D64550; stroke-width: 1.3; stroke-dasharray: 4 2.5; }
+  .pill-blue { fill: #257DE0; }
+  .pill-teal { fill: #009B7A; }
+  .pill-amber { fill: #E59800; }
+  .pill-red { fill: #D94854; }
+  .pill-slate { fill: #6B7C93; }
+  .txt-title { fill: #14284B; font-size: 13.5px; font-weight: 700; }
+  .txt-sec { fill: #14284B; font-size: 11px; font-weight: 700; }
+  .txt-main { fill: #14284B; font-size: 10.3px; font-weight: 600; }
+  .txt-sub { fill: #4A5A70; font-size: 9.1px; font-weight: 400; }
+  .txt-tiny { fill: #5B6B80; font-size: 8.3px; font-weight: 400; }
+  .txt-mono { fill: #14284B; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 9.2px; font-weight: 600; }
+  .txt-inv { fill: #FFFFFF; font-size: 10.3px; font-weight: 600; }
+  .txt-inv-sub { fill: #D9E6F7; font-size: 9.1px; }
+  .txt-teal { fill: #007A60; font-size: 9.4px; font-weight: 700; }
+  .txt-blue { fill: #185BB0; font-size: 9.4px; font-weight: 700; }
+  .txt-amber { fill: #A66500; font-size: 9.4px; font-weight: 700; }
+  .txt-red { fill: #C02E3B; font-size: 9.4px; font-weight: 700; }
+  .wire { fill: none; stroke: #6B7C93; stroke-width: 1.5; }
+  .wire-blue { fill: none; stroke: #257DE0; stroke-width: 1.7; }
+  .wire-teal { fill: none; stroke: #009B7A; stroke-width: 1.8; }
+  .wire-csa { fill: none; stroke: #009B7A; stroke-width: 1.7; stroke-dasharray: 5 3; }
+  .wire-amber { fill: none; stroke: #D98A00; stroke-width: 1.6; }
+  .grid-line { fill: none; stroke: #DCE3EC; stroke-width: 0.9; }
+  .axis-line { fill: none; stroke: #9BA8B8; stroke-width: 1.1; }
+  .curve-base { fill: none; stroke: #257DE0; stroke-width: 2.0; stroke-linejoin: round; stroke-linecap: round; }
+  .curve-base-dash { fill: none; stroke: #257DE0; stroke-width: 1.7; stroke-dasharray: 4.5 3; stroke-linejoin: round; }
+  .curve-dsbase { fill: none; stroke: #E59800; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+  .curve-ours { fill: none; stroke: #009B7A; stroke-width: 2.3; stroke-linejoin: round; stroke-linecap: round; }
+  .curve-ours-dash { fill: none; stroke: #009B7A; stroke-width: 1.9; stroke-dasharray: 4.5 3; stroke-linejoin: round; }
+  .curve-l16 { fill: none; stroke: #E57A1F; stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
+  .curve-l30 { fill: none; stroke: #009B7A; stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+
+  <defs>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#7D8FA6"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#10B981"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#F59E0B"/>
+    </marker>
+  </defs>
+
+<rect width="700" height="434" rx="12" class="svg-bg"/>
+
+  <!-- Title -->
+  <text x="16" y="24" class="txt-title">4. Dataset Audit: Train / Val / Test Splits &amp; Object-Scale Distribution (@ 640 px)</text>
+  <text x="16" y="40" class="txt-sub">Why urban_mix combines TACO (ground-level) + UAVVaste (aerial) and excludes Cigarette-Butt (macro close-ups)</text>
+
+  <!-- TOP PANEL: Split Counts Table + Proportional Train/Val/Test Bars -->
+  <rect x="16" y="52" width="668" height="184" rx="9" class="panel"/>
+  <text x="28" y="71" class="txt-sec">A. TRAIN / VAL / TEST SPLITS  (zero-leakage, 1 class: litter)</text>
+
+  <!-- Legend for splits -->
+  <rect x="456" y="61" width="9" height="9" rx="2" class="pill-blue"/>
+  <text x="469" y="69" class="txt-tiny">Train (70%)</text>
+  <rect x="530" y="61" width="9" height="9" rx="2" class="pill-amber"/>
+  <text x="543" y="69" class="txt-tiny">Val (15%)</text>
+  <rect x="596" y="61" width="9" height="9" rx="2" class="pill-teal"/>
+  <text x="609" y="69" class="txt-tiny">Test (15%)</text>
+
+  <!-- Column labels -->
+  <text x="28" y="90" class="txt-sub">Dataset</text>
+  <text x="182" y="90" class="txt-sub">Split Proportion (Train / Val / Test imgs)</text>
+  <text x="444" y="90" class="txt-sub">Objects (Tr / Va / Te)</text>
+  <text x="670" y="90" text-anchor="end" class="txt-sub">Status</text>
+
+  <!-- Row 1: TACO (1049 / 225 / 226 = 1500 imgs) -->
+  <rect x="26" y="97" width="648" height="30" rx="5" class="node-neutral"/>
+  <text x="34" y="111" class="txt-main">TACO (ground litter)</text>
+  <text x="34" y="122" class="txt-tiny">Official seed-0 split · EXIF fixed</text>
+  <rect x="182" y="105" width="171" height="14" rx="2" class="pill-blue"/>
+  <text x="267" y="115" text-anchor="middle" class="txt-inv" style="font-size:8.5px">1,049</text>
+  <rect x="354" y="105" width="37" height="14" rx="2" class="pill-amber"/>
+  <text x="372" y="115" text-anchor="middle" class="txt-inv" style="font-size:8.2px">225</text>
+  <rect x="392" y="105" width="37" height="14" rx="2" class="pill-teal"/>
+  <text x="410" y="115" text-anchor="middle" class="txt-inv" style="font-size:8.2px">226</text>
+  <text x="444" y="116" class="txt-mono">3,344 / 598 / 842</text>
+  <rect x="606" y="103" width="60" height="18" rx="4" class="node-csa"/>
+  <text x="636" y="115" text-anchor="middle" class="txt-teal">USED ✓</text>
+
+  <!-- Row 2: UAVVaste (540 / 116 / 116 = 772 imgs) -->
+  <rect x="26" y="131" width="648" height="30" rx="5" class="node-neutral"/>
+  <text x="34" y="145" class="txt-main">UAVVaste (drone aerial)</text>
+  <text x="34" y="156" class="txt-tiny">Official distribution JSON split</text>
+  <rect x="182" y="139" width="171" height="14" rx="2" class="pill-blue"/>
+  <text x="267" y="149" text-anchor="middle" class="txt-inv" style="font-size:8.5px">540</text>
+  <rect x="354" y="139" width="37" height="14" rx="2" class="pill-amber"/>
+  <text x="372" y="149" text-anchor="middle" class="txt-inv" style="font-size:8.2px">116</text>
+  <rect x="392" y="139" width="37" height="14" rx="2" class="pill-teal"/>
+  <text x="410" y="149" text-anchor="middle" class="txt-inv" style="font-size:8.2px">116</text>
+  <text x="444" y="150" class="txt-mono">2,595 / 616 / 507</text>
+  <rect x="606" y="137" width="60" height="18" rx="4" class="node-csa"/>
+  <text x="636" y="149" text-anchor="middle" class="txt-teal">USED ✓</text>
+
+  <!-- Row 3: urban_mix (1589 / 341 / 342 = 2272 imgs) -->
+  <rect x="26" y="165" width="648" height="30" rx="5" class="node-csa"/>
+  <text x="34" y="179" class="txt-main">urban_mix (TACO + UAV)</text>
+  <text x="34" y="190" class="txt-teal">Primary multi-scale benchmark</text>
+  <rect x="182" y="173" width="171" height="14" rx="2" class="pill-blue"/>
+  <text x="267" y="183" text-anchor="middle" class="txt-inv" style="font-size:8.5px">1,589 imgs</text>
+  <rect x="354" y="173" width="37" height="14" rx="2" class="pill-amber"/>
+  <text x="372" y="183" text-anchor="middle" class="txt-inv" style="font-size:8.2px">341</text>
+  <rect x="392" y="173" width="37" height="14" rx="2" class="pill-teal"/>
+  <text x="410" y="183" text-anchor="middle" class="txt-inv" style="font-size:8.2px">342</text>
+  <text x="444" y="184" class="txt-mono">5,939 / 1,214 / 1,349</text>
+  <rect x="598" y="171" width="68" height="18" rx="4" class="pill-teal"/>
+  <text x="632" y="183" text-anchor="middle" class="txt-inv" style="font-size:8.5px">BENCHMARK</text>
+
+  <!-- Row 4: cigbutt (excluded) -->
+  <rect x="26" y="199" width="648" height="29" rx="5" class="node-masked"/>
+  <text x="34" y="213" class="txt-main">Cigarette-Butt (audited)</text>
+  <text x="34" y="224" class="txt-red">Only 3 small objs in 2,894 total!</text>
+  <rect x="182" y="207" width="171" height="13" rx="2" class="pill-slate" opacity="0.55"/>
+  <text x="267" y="216.5" text-anchor="middle" class="txt-inv" style="font-size:8.2px">1,425 / 305 / 306 (macro close-ups)</text>
+  <text x="444" y="217" class="txt-sub">2,015 / 418 / 461</text>
+  <rect x="598" y="205" width="68" height="18" rx="4" class="node-masked"/>
+  <text x="632" y="217" text-anchor="middle" class="txt-red">EXCLUDED</text>
+
+  <!-- BOTTOM PANEL: COCO Object-Size Distribution (@ 640px) -->
+  <rect x="16" y="248" width="668" height="176" rx="9" class="panel"/>
+  <text x="28" y="267" class="txt-sec">B. COCO OBJECT-SCALE DISTRIBUTION ON TEST SPLIT  (@ 640 px: Small &lt;32² · Med 32²–96² · Large &gt;96²)</text>
+
+  <!-- Size legend -->
+  <rect x="28" y="276" width="9" height="9" rx="2" class="pill-teal"/>
+  <text x="41" y="284" class="txt-tiny">Small (&lt; 32×32 px)</text>
+  <rect x="148" y="276" width="9" height="9" rx="2" class="pill-amber"/>
+  <text x="161" y="284" class="txt-tiny">Medium (32–96 px)</text>
+  <rect x="268" y="276" width="9" height="9" rx="2" class="pill-blue"/>
+  <text x="281" y="284" class="txt-tiny">Large (&gt; 96×96 px)</text>
+  <text x="670" y="284" text-anchor="end" class="txt-sub">Median side @ 640 px</text>
+
+  <!-- Stacked 100% scale bars (bar x=156..516, total width = 360px) -->
+  <!-- 1. TACO test: 485 small (57.6%=207px), 236 med (28.0%=101px), 121 large (14.4%=52px) -->
+  <text x="28" y="308" class="txt-main">TACO test</text>
+  <text x="28" y="319" class="txt-tiny">842 objs (485 S / 121 L)</text>
+  <rect x="156" y="297" width="207" height="20" rx="2" class="pill-teal"/>
+  <text x="259" y="310.5" text-anchor="middle" class="txt-inv" style="font-size:8.8px">57.6% Small</text>
+  <rect x="364" y="297" width="100" height="20" rx="2" class="pill-amber"/>
+  <text x="414" y="310.5" text-anchor="middle" class="txt-inv" style="font-size:8.8px">28.0%</text>
+  <rect x="465" y="297" width="51" height="20" rx="2" class="pill-blue"/>
+  <text x="490" y="310.5" text-anchor="middle" class="txt-inv" style="font-size:8.4px">14.4%</text>
+  <text x="530" y="311" class="txt-mono">23.8 px</text>
+  <text x="588" y="311" class="txt-sub">Balanced S+L</text>
+
+  <!-- 2. UAVVaste test: 486 small (95.9%=345px), 20 med (3.9%=14px), 1 large (0.2%=1px) -->
+  <text x="28" y="339" class="txt-main">UAVVaste test</text>
+  <text x="28" y="350" class="txt-tiny">507 objs (486 S / 1 L)</text>
+  <rect x="156" y="328" width="345" height="20" rx="2" class="pill-teal"/>
+  <text x="328" y="341.5" text-anchor="middle" class="txt-inv" style="font-size:8.8px">95.9% Small (extreme tiny aerial litter)</text>
+  <rect x="502" y="328" width="14" height="20" rx="2" class="pill-amber"/>
+  <text x="530" y="342" class="txt-teal">12.9 px</text>
+  <text x="588" y="342" class="txt-sub">Tiny-obj stress</text>
+
+  <!-- 3. urban_mix test: 971 small (72.0%=259px), 256 med (19.0%=68px), 122 large (9.0%=33px) -->
+  <text x="28" y="370" class="txt-main">urban_mix test</text>
+  <text x="28" y="381" class="txt-teal">1,349 objs (971 S / 122 L)</text>
+  <rect x="156" y="359" width="259" height="20" rx="2" class="pill-teal"/>
+  <text x="285" y="372.5" text-anchor="middle" class="txt-inv" style="font-size:8.8px">72.0% Small (971)</text>
+  <rect x="416" y="359" width="67" height="20" rx="2" class="pill-amber"/>
+  <text x="449" y="372.5" text-anchor="middle" class="txt-inv" style="font-size:8.6px">19.0%</text>
+  <rect x="484" y="359" width="32" height="20" rx="2" class="pill-blue"/>
+  <text x="500" y="372.5" text-anchor="middle" class="txt-inv" style="font-size:8.2px">9%</text>
+  <text x="530" y="373" class="txt-mono">16.8 px</text>
+  <text x="588" y="373" class="txt-teal">Full test suite</text>
+
+  <!-- 4. CigButt test: 0 small (0%), 445 med (96.5%=347px), 16 large (3.5%=13px) -->
+  <text x="28" y="401" class="txt-main">Cig-Butt (excl.)</text>
+  <text x="28" y="412" class="txt-red">461 objs (0 Small!)</text>
+  <rect x="156" y="390" width="347" height="20" rx="2" class="pill-amber" opacity="0.55"/>
+  <text x="329" y="403.5" text-anchor="middle" class="txt-inv" style="font-size:8.8px">96.5% Medium close-ups (0.0% Small)</text>
+  <rect x="504" y="390" width="12" height="20" rx="2" class="pill-blue" opacity="0.55"/>
+  <text x="530" y="404" class="txt-red">64.3 px</text>
+  <text x="588" y="404" class="txt-red">No small signal</text>
+
+</svg>

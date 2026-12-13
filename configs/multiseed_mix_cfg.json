@@ -1,0 +1,97 @@
+{
+  "project_dir": "/content/runs/multiseed_mix",
+  "max_parallel": 3,
+  "out_csv": "/content/results/multiseed_mix_s12_eval.csv",
+  "measure_speed": false,
+  "splits": {
+    "urban_mix_test": "/content/data/urban_mix/test",
+    "taco_test": "/content/data/taco/test",
+    "uavvaste_test": "/content/data/uavvaste/test"
+  },
+  "jobs": [
+    {
+      "name": "base_s1",
+      "exp": "base",
+      "data": "/content/data/urban_mix/data.yaml",
+      "weights": "/content/weights/yolo26n.pt",
+      "epochs": 80,
+      "patience": 25,
+      "seed": 1,
+      "batch": 16,
+      "imgsz": 640,
+      "workers": 3,
+      "optimizer": "AdamW",
+      "lr0": 0.001
+    },
+    {
+      "name": "ds_base_s64_s1",
+      "exp": "ds_base_s64",
+      "data": "/content/data/urban_mix/data.yaml",
+      "weights": "/content/weights/yolo26n.pt",
+      "epochs": 80,
+      "patience": 25,
+      "seed": 1,
+      "batch": 16,
+      "imgsz": 640,
+      "workers": 3,
+      "optimizer": "AdamW",
+      "lr0": 0.001
+    },
+    {
+      "name": "ds_csa_both_s64_s1",
+      "exp": "ds_csa_both_s64",
+      "data": "/content/data/urban_mix/data.yaml",
+      "weights": "/content/weights/yolo26n.pt",
+      "epochs": 80,
+      "patience": 25,
+      "seed": 1,
+      "batch": 16,
+      "imgsz": 640,
+      "workers": 3,
+      "optimizer": "AdamW",
+      "lr0": 0.001
+    },
+    {
+      "name": "base_s2",
+      "exp": "base",
+      "data": "/content/data/urban_mix/data.yaml",
+      "weights": "/content/weights/yolo26n.pt",
+      "epochs": 80,
+      "patience": 25,
+      "seed": 2,
+      "batch": 16,
+      "imgsz": 640,
+      "workers": 3,
+      "optimizer": "AdamW",
+      "lr0": 0.001
+    },
+    {
+      "name": "ds_base_s64_s2",
+      "exp": "ds_base_s64",
+      "data": "/content/data/urban_mix/data.yaml",
+      "weights": "/content/weights/yolo26n.pt",
+      "epochs": 80,
+      "patience": 25,
+      "seed": 2,
+      "batch": 16,
+      "imgsz": 640,
+      "workers": 3,
+      "optimizer": "AdamW",
+      "lr0": 0.001
+    },
+    {
+      "name": "ds_csa_both_s64_s2",
+      "exp": "ds_csa_both_s64",
+      "data": "/content/data/urban_mix/data.yaml",
+      "weights": "/content/weights/yolo26n.pt",
+      "epochs": 80,
+      "patience": 25,
+      "seed": 2,
+      "batch": 16,
+      "imgsz": 640,
+      "workers": 3,
+      "optimizer": "AdamW",
+      "lr0": 0.001
+    }
+  ]
+}

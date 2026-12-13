@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 566" width="700" height="566" role="img">
+<style>
+  svg { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  .svg-bg { fill: #FDFCFA; }
+  .panel { fill: #F6F8FB; stroke: #D5DEE8; stroke-width: 1.2; }
+  .panel-fine { fill: #EFFBF7; stroke: #8EDAC2; stroke-width: 1.2; }
+  .panel-warn { fill: #FFF9EC; stroke: #F0C975; stroke-width: 1.2; }
+  .node-trunk { fill: #EDF5FF; stroke: #257DE0; stroke-width: 1.3; }
+  .node-p5 { fill: #DCEBFF; stroke: #185BB0; stroke-width: 1.6; }
+  .node-fine { fill: #E6FAF3; stroke: #009B7A; stroke-width: 1.3; }
+  .node-csa { fill: #D5F6EC; stroke: #008A6C; stroke-width: 1.8; }
+  .node-amber { fill: #FFF4D9; stroke: #D98A00; stroke-width: 1.5; }
+  .node-neutral { fill: #FFFFFF; stroke: #C3CEDB; stroke-width: 1.2; }
+  .node-banner { fill: #14284B; stroke: #14284B; stroke-width: 1.3; }
+  .node-masked { fill: #FDEEEF; stroke: #D64550; stroke-width: 1.3; stroke-dasharray: 4 2.5; }
+  .pill-blue { fill: #257DE0; }
+  .pill-teal { fill: #009B7A; }
+  .pill-amber { fill: #E59800; }
+  .pill-red { fill: #D94854; }
+  .pill-slate { fill: #6B7C93; }
+  .txt-title { fill: #14284B; font-size: 13.5px; font-weight: 700; }
+  .txt-sec { fill: #14284B; font-size: 11px; font-weight: 700; }
+  .txt-main { fill: #14284B; font-size: 10.3px; font-weight: 600; }
+  .txt-sub { fill: #4A5A70; font-size: 9.1px; font-weight: 400; }
+  .txt-tiny { fill: #5B6B80; font-size: 8.3px; font-weight: 400; }
+  .txt-mono { fill: #14284B; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 9.2px; font-weight: 600; }
+  .txt-inv { fill: #FFFFFF; font-size: 10.3px; font-weight: 600; }
+  .txt-inv-sub { fill: #D9E6F7; font-size: 9.1px; }
+  .txt-teal { fill: #007A60; font-size: 9.4px; font-weight: 700; }
+  .txt-blue { fill: #185BB0; font-size: 9.4px; font-weight: 700; }
+  .txt-amber { fill: #A66500; font-size: 9.4px; font-weight: 700; }
+  .txt-red { fill: #C02E3B; font-size: 9.4px; font-weight: 700; }
+  .wire { fill: none; stroke: #6B7C93; stroke-width: 1.5; }
+  .wire-blue { fill: none; stroke: #257DE0; stroke-width: 1.7; }
+  .wire-teal { fill: none; stroke: #009B7A; stroke-width: 1.8; }
+  .wire-csa { fill: none; stroke: #009B7A; stroke-width: 1.7; stroke-dasharray: 5 3; }
+  .wire-amber { fill: none; stroke: #D98A00; stroke-width: 1.6; }
+  .grid-line { fill: none; stroke: #DCE3EC; stroke-width: 0.9; }
+  .axis-line { fill: none; stroke: #9BA8B8; stroke-width: 1.1; }
+  .curve-base { fill: none; stroke: #257DE0; stroke-width: 2.0; stroke-linejoin: round; stroke-linecap: round; }
+  .curve-base-dash { fill: none; stroke: #257DE0; stroke-width: 1.7; stroke-dasharray: 4.5 3; stroke-linejoin: round; }
+  .curve-dsbase { fill: none; stroke: #E59800; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+  .curve-ours { fill: none; stroke: #009B7A; stroke-width: 2.3; stroke-linejoin: round; stroke-linecap: round; }
+  .curve-ours-dash { fill: none; stroke: #009B7A; stroke-width: 1.9; stroke-dasharray: 4.5 3; stroke-linejoin: round; }
+  .curve-l16 { fill: none; stroke: #E57A1F; stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
+  .curve-l30 { fill: none; stroke: #009B7A; stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+
+  <defs>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#7D8FA6"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#10B981"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#F59E0B"/>
+    </marker>
+  </defs>
+
+<rect width="700" height="566" rx="12" class="svg-bg"/>
+
+  <!-- Title & Legend -->
+  <text x="16" y="24" class="txt-title">1. YOLO26n-DS-CSA Full Architecture (Dual-Stem + Deep P2/4 + Surgical CSA)</text>
+  <rect x="16" y="34" width="10" height="10" rx="2" class="node-trunk"/>
+  <text x="31" y="42.5" class="txt-sub">Untouched Stock Trunk (100% COCO init)</text>
+  <rect x="226" y="34" width="10" height="10" rx="2" class="node-fine"/>
+  <text x="241" y="42.5" class="txt-sub">New Fine Branch (+0.075M, L1..L4 init)</text>
+  <rect x="434" y="34" width="10" height="10" rx="2" class="node-csa"/>
+  <text x="449" y="42.5" class="txt-sub">Cross-Scale Attention (zero-init)</text>
+  <rect x="610" y="34" width="10" height="10" rx="2" class="node-amber"/>
+  <text x="625" y="42.5" class="txt-sub">Dual-Stem</text>
+
+  <!-- Shared Input + L0 Stride-1 Stem -->
+  <rect x="175" y="56" width="350" height="44" rx="8" class="node-amber"/>
+  <text x="350" y="74" text-anchor="middle" class="txt-main">Input 640×640×3  →  L0: Conv 3×3, stride=1  (640×640, 16ch)</text>
+  <text x="350" y="90" text-anchor="middle" class="txt-sub">Reuses stock L0 weights at full resolution — forks cleanly into two synchronized lanes</text>
+
+  <!-- Dual-Stem Fork Wires -->
+  <path d="M 275 100 L 275 112 L 190 112 L 190 124" class="wire-blue" marker-end="url(#arr-blue)"/>
+  <path d="M 425 100 L 425 112 L 542 112 L 542 124" class="wire-teal" marker-end="url(#arr-teal)"/>
+
+  <!-- LEFT LANE: Untouched Stock Stride-32 Trunk -->
+  <rect x="16" y="126" width="348" height="248" rx="10" class="panel"/>
+  <text x="28" y="145" class="txt-blue">UNTOUCHED STRIDE-32 TRUNK  (Exact stock YOLO26n backbone)</text>
+
+  <rect x="28" y="155" width="324" height="32" rx="6" class="node-amber"/>
+  <text x="190" y="170" text-anchor="middle" class="txt-main">L1: AvgPool2d(k=1, s=2)  →  320×320, 16ch</text>
+  <text x="190" y="182" text-anchor="middle" class="txt-sub">Exact x[:,:,::2,::2] == stock L0(s=2)  (0.00e+00 error, 0 params)</text>
+
+  <line x1="190" y1="187" x2="190" y2="198" class="wire-blue" marker-end="url(#arr-blue)"/>
+  <rect x="28" y="200" width="324" height="34" rx="6" class="node-trunk"/>
+  <text x="190" y="215" text-anchor="middle" class="txt-main">L2–L5: Conv/C3k2  →  P3/8  (80×80, 128ch)</text>
+  <text x="190" y="228" text-anchor="middle" class="txt-sub">Exact stock L1..L4  ·  Supplies Query Q to CSA #1 (L16)</text>
+
+  <line x1="190" y1="234" x2="190" y2="245" class="wire-blue" marker-end="url(#arr-blue)"/>
+  <rect x="28" y="247" width="324" height="34" rx="6" class="node-trunk"/>
+  <text x="190" y="262" text-anchor="middle" class="txt-main">L6–L7: Conv/C3k2  →  P4/16  (40×40, 128ch)</text>
+  <text x="190" y="275" text-anchor="middle" class="txt-sub">Exact stock L5..L6  ·  Plain Concat at L13 (no CSA, protects AP_large)</text>
+
+  <line x1="190" y1="281" x2="190" y2="292" class="wire-blue" marker-end="url(#arr-blue)"/>
+  <rect x="28" y="294" width="324" height="24" rx="6" class="node-trunk"/>
+  <text x="190" y="310" text-anchor="middle" class="txt-main">L8–L9: Conv/C3k2  →  20×20, 256ch  (stock L7..L8)</text>
+
+  <line x1="190" y1="318" x2="190" y2="328" class="wire-blue" marker-end="url(#arr-blue)"/>
+  <rect x="28" y="330" width="324" height="35" rx="6" class="node-p5"/>
+  <text x="190" y="345" text-anchor="middle" class="txt-main">L10–L11: SPPF + C2PSA  →  P5/32  (20×20, 256ch)</text>
+  <text x="190" y="358" text-anchor="middle" class="txt-blue">TRUE Stride-32 Global Context — feeds K,V to CSA #1 &amp; CSA #2!</text>
+
+  <!-- RIGHT LANE: Dedicated Deep Stride-4 Fine Branch -->
+  <rect x="398" y="126" width="286" height="248" rx="10" class="panel-fine"/>
+  <text x="410" y="145" class="txt-teal">DEEP STRIDE-4 FINE BRANCH  (+0.075M params)</text>
+
+  <rect x="412" y="155" width="258" height="32" rx="6" class="node-fine"/>
+  <text x="541" y="170" text-anchor="middle" class="txt-main">L24: Conv 3×3, s=2  (320×320, 32ch)</text>
+  <text x="541" y="182" text-anchor="middle" class="txt-sub">Warm-started directly from stock L1</text>
+
+  <line x1="541" y1="187" x2="541" y2="200" class="wire-teal" marker-end="url(#arr-teal)"/>
+  <rect x="412" y="202" width="258" height="32" rx="6" class="node-fine"/>
+  <text x="541" y="217" text-anchor="middle" class="txt-main">L25: C3k2  (320×320, 64ch)</text>
+  <text x="541" y="229" text-anchor="middle" class="txt-sub">Warm-started directly from stock L2</text>
+
+  <line x1="541" y1="234" x2="541" y2="247" class="wire-teal" marker-end="url(#arr-teal)"/>
+  <rect x="412" y="249" width="258" height="32" rx="6" class="node-fine"/>
+  <text x="541" y="264" text-anchor="middle" class="txt-main">L26: Conv 3×3, s=2  (160×160, 64ch)</text>
+  <text x="541" y="276" text-anchor="middle" class="txt-sub">Warm-started directly from stock L3</text>
+
+  <line x1="541" y1="281" x2="541" y2="296" class="wire-teal" marker-end="url(#arr-teal)"/>
+  <rect x="412" y="298" width="258" height="58" rx="6" class="node-fine"/>
+  <text x="541" y="316" text-anchor="middle" class="txt-main">L27: C3k2  →  Deep P2/4  (160×160, 128ch)</text>
+  <text x="541" y="331" text-anchor="middle" class="txt-sub">Warm-started from stock L4 — same 4-stage</text>
+  <text x="541" y="344" text-anchor="middle" class="txt-teal">semantic depth as P3, at 4× pixel area!</text>
+
+  <!-- Routing Bus from Backbone to Neck Heads -->
+  <!-- L11 P5/32 -> H5/32 -->
+  <path d="M 88 365 L 88 418" class="wire-blue" marker-end="url(#arr-blue)"/>
+  <!-- L7 P4/16 -> H4/16 -->
+  <path d="M 352 264 L 372 264 L 372 390 L 244 390 L 244 418" class="wire" marker-end="url(#arr-gray)"/>
+  <!-- L5 P3/8 -> Q of H3/8 (CSA #1) -->
+  <path d="M 352 217 L 382 217 L 382 418" class="wire-blue" marker-end="url(#arr-blue)"/>
+  <!-- L11 P5/32 -> K,V dashed emerald bus to CSA #1 (L16) & CSA #2 (L30) -->
+  <path d="M 352 348 L 392 348 L 392 404 L 434 404 L 434 418" class="wire-csa" marker-end="url(#arr-teal)"/>
+  <path d="M 434 404 L 560 404 L 560 418" class="wire-csa" marker-end="url(#arr-teal)"/>
+  <rect x="440" y="388" width="114" height="14" rx="3" class="svg-bg"/>
+  <text x="497" y="398.5" text-anchor="middle" class="txt-teal">K,V = L11 (P5/32)</text>
+
+  <!-- L27 Deep P2/4 -> H2/4 (L30) -->
+  <path d="M 618 356 L 618 418" class="wire-teal" marker-end="url(#arr-teal)"/>
+
+  <!-- NECK / MULTI-SCALE HEADS ROW (y=420..488) -->
+  <rect x="16" y="420" width="144" height="68" rx="8" class="node-trunk"/>
+  <text x="88" y="438" text-anchor="middle" class="txt-main">H5/32  (L23 + PSA)</text>
+  <text x="88" y="453" text-anchor="middle" class="txt-mono">20×20 · 256ch</text>
+  <text x="88" y="468" text-anchor="middle" class="txt-sub">Untouched stock neck</text>
+  <text x="88" y="480" text-anchor="middle" class="txt-blue">Large objects</text>
+
+  <rect x="172" y="420" width="144" height="68" rx="8" class="node-trunk"/>
+  <text x="244" y="438" text-anchor="middle" class="txt-main">H4/16  (L20)</text>
+  <text x="244" y="453" text-anchor="middle" class="txt-mono">40×40 · 128ch</text>
+  <text x="244" y="468" text-anchor="middle" class="txt-sub">Plain Concat at L13</text>
+  <text x="244" y="480" text-anchor="middle" class="txt-blue">Med / Large objects</text>
+
+  <rect x="328" y="420" width="164" height="68" rx="8" class="node-csa"/>
+  <text x="410" y="437" text-anchor="middle" class="txt-main">H3/8  (L16→L17)</text>
+  <text x="410" y="452" text-anchor="middle" class="txt-teal">CSA #1: Q=L5, K/V=L11</text>
+  <text x="410" y="466" text-anchor="middle" class="txt-mono">80×80 · 64ch</text>
+  <text x="410" y="479" text-anchor="middle" class="txt-sub">Full 400-token P5 context</text>
+
+  <!-- Upsample arrow H3/8 -> H2/4 -->
+  <line x1="492" y1="454" x2="504" y2="454" class="wire-teal" marker-end="url(#arr-teal)"/>
+
+  <rect x="506" y="420" width="178" height="68" rx="8" class="node-csa"/>
+  <text x="595" y="437" text-anchor="middle" class="txt-main">H2/4  (L30→L31)</text>
+  <text x="595" y="452" text-anchor="middle" class="txt-teal">Pooled-CSA #2: Q=L27</text>
+  <text x="595" y="466" text-anchor="middle" class="txt-mono">160×160 · 64ch</text>
+  <text x="595" y="479" text-anchor="middle" class="txt-sub">Avg+Max 200-tok P5 · L16 init</text>
+
+  <!-- Connectors to Detect -->
+  <line x1="88" y1="488" x2="88" y2="506" class="wire-blue" marker-end="url(#arr-blue)"/>
+  <line x1="244" y1="488" x2="244" y2="506" class="wire-blue" marker-end="url(#arr-blue)"/>
+  <line x1="410" y1="488" x2="410" y2="506" class="wire-teal" marker-end="url(#arr-teal)"/>
+  <line x1="595" y1="488" x2="595" y2="506" class="wire-teal" marker-end="url(#arr-teal)"/>
+
+  <!-- L32: 4-Head Detect Banner -->
+  <rect x="16" y="508" width="668" height="50" rx="8" class="node-banner"/>
+  <text x="350" y="528" text-anchor="middle" class="txt-inv">L32: 4-Head Detect([H2/4, H3/8, H4/16, H5/32])  —  Native NMS-Free (one2one) + NMS (one2many)</text>
+  <text x="350" y="546" text-anchor="middle" class="txt-inv-sub">c3=80 surgical COCO transfer  ·  2.90M params (+0.37M vs 2.53M stock)  ·  22.4 GFLOPs  ·  16.1 ms (62.1 FPS on A100)</text>
+
+</svg>

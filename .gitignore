@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/
+
+# Data, Weights, Training Runs & Secrets
+data/
+runs/
+weights/
+*.pt
+*.onnx
+*.engine
+*.zip
+*.tar.gz
+.kaggle/
+kaggle.json
+access_token

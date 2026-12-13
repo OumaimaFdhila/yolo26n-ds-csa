@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 422" width="700" height="422" role="img">
+<style>
+  svg { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  .svg-bg { fill: #FDFCFA; }
+  .panel { fill: #F6F8FB; stroke: #D5DEE8; stroke-width: 1.2; }
+  .panel-fine { fill: #EFFBF7; stroke: #8EDAC2; stroke-width: 1.2; }
+  .panel-warn { fill: #FFF9EC; stroke: #F0C975; stroke-width: 1.2; }
+  .node-trunk { fill: #EDF5FF; stroke: #257DE0; stroke-width: 1.3; }
+  .node-p5 { fill: #DCEBFF; stroke: #185BB0; stroke-width: 1.6; }
+  .node-fine { fill: #E6FAF3; stroke: #009B7A; stroke-width: 1.3; }
+  .node-csa { fill: #D5F6EC; stroke: #008A6C; stroke-width: 1.8; }
+  .node-amber { fill: #FFF4D9; stroke: #D98A00; stroke-width: 1.5; }
+  .node-neutral { fill: #FFFFFF; stroke: #C3CEDB; stroke-width: 1.2; }
+  .node-banner { fill: #14284B; stroke: #14284B; stroke-width: 1.3; }
+  .node-masked { fill: #FDEEEF; stroke: #D64550; stroke-width: 1.3; stroke-dasharray: 4 2.5; }
+  .pill-blue { fill: #257DE0; }
+  .pill-teal { fill: #009B7A; }
+  .pill-amber { fill: #E59800; }
+  .pill-red { fill: #D94854; }
+  .pill-slate { fill: #6B7C93; }
+  .txt-title { fill: #14284B; font-size: 13.5px; font-weight: 700; }
+  .txt-sec { fill: #14284B; font-size: 11px; font-weight: 700; }
+  .txt-main { fill: #14284B; font-size: 10.3px; font-weight: 600; }
+  .txt-sub { fill: #4A5A70; font-size: 9.1px; font-weight: 400; }
+  .txt-tiny { fill: #5B6B80; font-size: 8.3px; font-weight: 400; }
+  .txt-mono { fill: #14284B; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 9.2px; font-weight: 600; }
+  .txt-inv { fill: #FFFFFF; font-size: 10.3px; font-weight: 600; }
+  .txt-inv-sub { fill: #D9E6F7; font-size: 9.1px; }
+  .txt-teal { fill: #007A60; font-size: 9.4px; font-weight: 700; }
+  .txt-blue { fill: #185BB0; font-size: 9.4px; font-weight: 700; }
+  .txt-amber { fill: #A66500; font-size: 9.4px; font-weight: 700; }
+  .txt-red { fill: #C02E3B; font-size: 9.4px; font-weight: 700; }
+  .wire { fill: none; stroke: #6B7C93; stroke-width: 1.5; }
+  .wire-blue { fill: none; stroke: #257DE0; stroke-width: 1.7; }
+  .wire-teal { fill: none; stroke: #009B7A; stroke-width: 1.8; }
+  .wire-csa { fill: none; stroke: #009B7A; stroke-width: 1.7; stroke-dasharray: 5 3; }
+  .wire-amber { fill: none; stroke: #D98A00; stroke-width: 1.6; }
+  .grid-line { fill: none; stroke: #DCE3EC; stroke-width: 0.9; }
+  .axis-line { fill: none; stroke: #9BA8B8; stroke-width: 1.1; }
+  .curve-base { fill: none; stroke: #257DE0; stroke-width: 2.0; stroke-linejoin: round; stroke-linecap: round; }
+  .curve-base-dash { fill: none; stroke: #257DE0; stroke-width: 1.7; stroke-dasharray: 4.5 3; stroke-linejoin: round; }
+  .curve-dsbase { fill: none; stroke: #E59800; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+  .curve-ours { fill: none; stroke: #009B7A; stroke-width: 2.3; stroke-linejoin: round; stroke-linecap: round; }
+  .curve-ours-dash { fill: none; stroke: #009B7A; stroke-width: 1.9; stroke-dasharray: 4.5 3; stroke-linejoin: round; }
+  .curve-l16 { fill: none; stroke: #E57A1F; stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
+  .curve-l30 { fill: none; stroke: #009B7A; stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+
+  <defs>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#7D8FA6"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#10B981"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#F59E0B"/>
+    </marker>
+  </defs>
+
+<rect width="700" height="422" rx="12" class="svg-bg"/>
+
+  <!-- Title -->
+  <text x="16" y="24" class="txt-title">3. Scale-Aware Assignment (SA-Assign ≤ 64 px) &amp; Component Ablation Proof</text>
+  <text x="16" y="40" class="txt-sub">Why a naive 4-head P2 detector drops AP_large — and how SA-Assign + Dual-Stem + CSA solve both scales</text>
+
+  <!-- LEFT TOP PANEL: The 4-Head Anchor Imbalance -->
+  <rect x="16" y="52" width="326" height="198" rx="9" class="panel"/>
+  <text x="28" y="71" class="txt-red">PROBLEM: 4-HEAD ANCHOR IMBALANCE (640 px)</text>
+  <text x="28" y="86" class="txt-sub">Total anchors = 34,000  ·  P2/4 owns 64/85 = 75.3%!</text>
+
+  <rect x="28" y="96" width="227" height="22" rx="3" class="pill-teal"/>
+  <text x="141" y="110.5" text-anchor="middle" class="txt-inv">P2/4: 25,600 (75.3%)</text>
+  <rect x="256" y="96" width="56" height="22" rx="2" class="pill-blue"/>
+  <text x="284" y="110.5" text-anchor="middle" class="txt-inv">P3</text>
+  <rect x="313" y="96" width="13" height="22" rx="2" class="pill-amber"/>
+  <rect x="327" y="96" width="4" height="22" rx="1" class="pill-slate"/>
+  <text x="28" y="131" class="txt-sub">P3: 6,400 (18.8%)  ·  P4: 1,600 (4.7%)  ·  P5: 400 (1.2%)</text>
+
+  <rect x="28" y="144" width="132" height="94" rx="6" class="node-masked"/>
+  <text x="94" y="160" text-anchor="middle" class="txt-red">Large Box (120×120)</text>
+  <g fill="#EF4444" opacity="0.7">
+    <circle cx="44" cy="172" r="2.2"/><circle cx="56" cy="172" r="2.2"/><circle cx="68" cy="172" r="2.2"/><circle cx="80" cy="172" r="2.2"/><circle cx="92" cy="172" r="2.2"/><circle cx="104" cy="172" r="2.2"/><circle cx="116" cy="172" r="2.2"/><circle cx="128" cy="172" r="2.2"/><circle cx="140" cy="172" r="2.2"/>
+    <circle cx="44" cy="184" r="2.2"/><circle cx="56" cy="184" r="2.2"/><circle cx="68" cy="184" r="2.2"/><circle cx="80" cy="184" r="2.2"/><circle cx="92" cy="184" r="2.2"/><circle cx="104" cy="184" r="2.2"/><circle cx="116" cy="184" r="2.2"/><circle cx="128" cy="184" r="2.2"/><circle cx="140" cy="184" r="2.2"/>
+    <circle cx="44" cy="196" r="2.2"/><circle cx="56" cy="196" r="2.2"/><circle cx="68" cy="196" r="2.2"/><circle cx="80" cy="196" r="2.2"/><circle cx="92" cy="196" r="2.2"/><circle cx="104" cy="196" r="2.2"/><circle cx="116" cy="196" r="2.2"/><circle cx="128" cy="196" r="2.2"/><circle cx="140" cy="196" r="2.2"/>
+    <circle cx="44" cy="208" r="2.2"/><circle cx="56" cy="208" r="2.2"/><circle cx="68" cy="208" r="2.2"/><circle cx="80" cy="208" r="2.2"/><circle cx="92" cy="208" r="2.2"/><circle cx="104" cy="208" r="2.2"/><circle cx="116" cy="208" r="2.2"/><circle cx="128" cy="208" r="2.2"/><circle cx="140" cy="208" r="2.2"/>
+  </g>
+  <text x="94" y="228" text-anchor="middle" class="txt-sub">~900 P2 centers vs ~16 P5</text>
+
+  <rect x="172" y="144" width="158" height="94" rx="6" class="node-neutral"/>
+  <text x="182" y="162" class="txt-main">56× More P2 Anchors</text>
+  <text x="182" y="178" class="txt-sub">Standard TaskAlignedAssigner</text>
+  <text x="182" y="191" class="txt-sub">lets P2 steal positive matches</text>
+  <text x="182" y="204" class="txt-sub">on large objects despite tiny</text>
+  <text x="182" y="217" class="txt-sub">receptive field → starves P5</text>
+  <text x="182" y="231" class="txt-red">and drops AP_large!</text>
+
+  <!-- RIGHT TOP PANEL: The SA-Assign Solution -->
+  <rect x="358" y="52" width="326" height="198" rx="9" class="panel-fine"/>
+  <text x="370" y="71" class="txt-teal">SOLUTION: SA-ASSIGN (max_p2_side = 64 px)</text>
+  <text x="370" y="86" class="txt-sub">Applied to both one2many (topk=10) &amp; one2one (topk2=1)</text>
+
+  <rect x="370" y="98" width="302" height="54" rx="7" class="node-neutral"/>
+  <text x="382" y="114" class="txt-main">Case A: GT area ≤ 64² px²  (small / small-med litter)</text>
+  <rect x="382" y="122" width="64" height="22" rx="4" class="node-csa"/>
+  <text x="414" y="136.5" text-anchor="middle" class="txt-teal">P2/4 ✓</text>
+  <rect x="454" y="122" width="64" height="22" rx="4" class="node-trunk"/>
+  <text x="486" y="136.5" text-anchor="middle" class="txt-blue">P3/8 ✓</text>
+  <rect x="526" y="122" width="64" height="22" rx="4" class="node-trunk"/>
+  <text x="558" y="136.5" text-anchor="middle" class="txt-blue">P4/16 ✓</text>
+  <rect x="598" y="122" width="64" height="22" rx="4" class="node-trunk"/>
+  <text x="630" y="136.5" text-anchor="middle" class="txt-blue">P5/32 ✓</text>
+
+  <rect x="370" y="160" width="302" height="54" rx="7" class="node-neutral"/>
+  <text x="382" y="176" class="txt-main">Case B: GT area &gt; 64² px²  (large-med / large objects)</text>
+  <rect x="382" y="184" width="64" height="22" rx="4" class="node-masked"/>
+  <text x="414" y="198.5" text-anchor="middle" class="txt-red">P2 ✕</text>
+  <rect x="454" y="184" width="64" height="22" rx="4" class="node-trunk"/>
+  <text x="486" y="198.5" text-anchor="middle" class="txt-blue">P3/8 ✓</text>
+  <rect x="526" y="184" width="64" height="22" rx="4" class="node-trunk"/>
+  <text x="558" y="198.5" text-anchor="middle" class="txt-blue">P4/16 ✓</text>
+  <rect x="598" y="184" width="64" height="22" rx="4" class="node-p5"/>
+  <text x="630" y="198.5" text-anchor="middle" class="txt-blue">P5/32 ✓</text>
+
+  <text x="521" y="236" text-anchor="middle" class="txt-teal">P2 specializes on small litter · 100% large gradients stay on P3–P5</text>
+
+  <!-- BOTTOM PANEL: Ablation Ladder (Clean non-overlapping columns!) -->
+  <rect x="16" y="264" width="668" height="148" rx="9" class="panel"/>
+  <text x="28" y="284" class="txt-sec">HOW EACH CHANGE CONTRIBUTES  (urban_mix_test, NMS-free, Seed 0 · Seeds 1–2 val confirmed)</text>
+
+  <!-- Column headers -->
+  <text x="34" y="303" class="txt-sub">Architecture Variant</text>
+  <text x="242" y="303" class="txt-sub">AP_small (971 objs)</text>
+  <text x="424" y="303" class="txt-sub">AP_large (122 objs)</text>
+  <text x="664" y="303" text-anchor="end" class="txt-sub">Overall mAP</text>
+
+  <!-- Row 1: Stock -->
+  <rect x="26" y="310" width="648" height="28" rx="5" class="node-neutral"/>
+  <text x="36" y="328" class="txt-main">1. YOLO26n (stock base)</text>
+  <rect x="242" y="318" width="56" height="12" rx="3" class="pill-blue"/>
+  <text x="305" y="328" class="txt-mono">31.03</text>
+  <rect x="424" y="318" width="66" height="12" rx="3" class="pill-blue"/>
+  <text x="497" y="328" class="txt-mono">61.52</text>
+  <text x="664" y="328" text-anchor="end" class="txt-mono">36.64</text>
+
+  <!-- Row 2: DS-Base (no CSA) -->
+  <rect x="26" y="343" width="648" height="28" rx="5" class="node-amber"/>
+  <text x="36" y="361" class="txt-main">2. + Dual-Stem + SA-Assign (no CSA)</text>
+  <rect x="242" y="351" width="64" height="12" rx="3" class="pill-amber"/>
+  <text x="313" y="361" class="txt-mono">34.88 (+3.85)</text>
+  <rect x="424" y="351" width="62" height="12" rx="3" class="pill-red"/>
+  <text x="493" y="361" class="txt-red">58.30 (-3.22)</text>
+  <text x="664" y="361" text-anchor="end" class="txt-mono">39.13 (+2.49)</text>
+
+  <!-- Row 3: YOLO26n-DS-CSA -->
+  <rect x="26" y="376" width="648" height="28" rx="5" class="node-csa"/>
+  <text x="36" y="394" class="txt-main">3. + CSA @ P3 &amp; P2 [YOLO26n-DS-CSA]</text>
+  <rect x="242" y="384" width="68" height="12" rx="3" class="pill-teal"/>
+  <text x="317" y="394" class="txt-teal">35.50 (+4.47)</text>
+  <rect x="424" y="384" width="68" height="12" rx="3" class="pill-teal"/>
+  <text x="499" y="394" class="txt-teal">62.06 (+0.54)</text>
+  <text x="664" y="394" text-anchor="end" class="txt-teal">39.87 (+3.23)</text>
+
+</svg>

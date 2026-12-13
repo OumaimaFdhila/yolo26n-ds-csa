@@ -1,0 +1,69 @@
+{
+  "project_dir": "/content/runs/round2a",
+  "max_parallel": 2,
+  "out_csv": "/content/results/round2a_eval.csv",
+  "measure_speed": true,
+  "splits": {
+    "urban_mix_test": "/content/data/urban_mix/test",
+    "taco_test": "/content/data/taco/test",
+    "uavvaste_test": "/content/data/uavvaste/test"
+  },
+  "jobs": [
+    {
+      "name": "p2_par_csa_s0",
+      "exp": "p2_par_csa",
+      "data": "/content/data/urban_mix/data.yaml",
+      "weights": "/content/weights/yolo26n.pt",
+      "epochs": 80,
+      "patience": 25,
+      "seed": 0,
+      "batch": 16,
+      "imgsz": 640,
+      "workers": 5,
+      "optimizer": "AdamW",
+      "lr0": 0.001
+    },
+    {
+      "name": "hr_stem_s0",
+      "exp": "hr_stem",
+      "data": "/content/data/urban_mix/data.yaml",
+      "weights": "/content/weights/yolo26n.pt",
+      "epochs": 80,
+      "patience": 25,
+      "seed": 0,
+      "batch": 16,
+      "imgsz": 640,
+      "workers": 5,
+      "optimizer": "AdamW",
+      "lr0": 0.001
+    },
+    {
+      "name": "hr_csa_s0",
+      "exp": "hr_csa",
+      "data": "/content/data/urban_mix/data.yaml",
+      "weights": "/content/weights/yolo26n.pt",
+      "epochs": 80,
+      "patience": 25,
+      "seed": 0,
+      "batch": 16,
+      "imgsz": 640,
+      "workers": 5,
+      "optimizer": "AdamW",
+      "lr0": 0.001
+    },
+    {
+      "name": "hr_p6_csa_s0",
+      "exp": "hr_p6_csa",
+      "data": "/content/data/urban_mix/data.yaml",
+      "weights": "/content/weights/yolo26n.pt",
+      "epochs": 80,
+      "patience": 25,
+      "seed": 0,
+      "batch": 16,
+      "imgsz": 640,
+      "workers": 5,
+      "optimizer": "AdamW",
+      "lr0": 0.001
+    }
+  ]
+}
